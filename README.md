@@ -13,7 +13,12 @@ Using Microsoft Excel and Power Query, the project evaluates operating budget al
 
 The prepared data and analytical outputs are also used to develop a Power BI dashboard for communicating key findings and financial trends.
 
-The Maryland Operating Budget can be found [HERE]
+The Maryland Operating Budget can be found [HERE](https://mtp.maryland.gov/#!/dashboard).
+
+
+<img width="2005" height="1145" alt="Screenshot 2026-12-11 at 20-55-35 Maryland_Budget_Financial_Analysis pdf" src="https://github.com/user-attachments/assets/3a6b17ce-0b2b-413c-a71f-509049bed8f3" />
+<img width="2005" height="1145" alt="Screenshot 2026-12-11 at 20-55-41 Maryland_Budget_Financial_Analysis pdf" src="https://github.com/user-attachments/assets/c0b0971f-b5ac-4d5c-b72a-84d9562d874b" />
+
 
 ### Exploratory Analysis
 
